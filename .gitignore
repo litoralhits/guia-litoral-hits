@@ -1,0 +1,17 @@
+# Node
+node_modules/
+.next/
+
+# Flutter
+.dart_tool/
+.packages
+build/
+
+# Env
+.env
+.env.local
+mobile/.env
+admin/.env.local
+
+# OS
+.DS_Store
